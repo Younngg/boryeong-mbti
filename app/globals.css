@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in-up 0.45s ease-out both;
+}
+
+/* 결과 이미지 저장 시 html-to-image 캡처용 — 애니메이션/블러 방지 */
+.snapshot-export,
+.snapshot-export * {
+  animation: none !important;
+  transition: none !important;
+}
+
+/*
+ * html-to-image는 캔버스 크기를 *원본 노드*의 높이로 잡는다.
+ * filter로 사진만 빼면 레이아웃 높이는 그대로라 PNG에 빈칸이 남음.
+ * 저장 직전에만 사진 블록을 접어 실제 높이를 줄인다 (화면에서는 이 클래스를 잠깐만 붙임).
+ */
+.snapshot-compact-export [data-capture-hide] {
+  display: none !important;
+  margin: 0 !important;
+}
