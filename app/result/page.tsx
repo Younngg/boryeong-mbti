@@ -125,7 +125,7 @@ function ResultContent() {
           rel="noopener noreferrer"
           className="mt-6 flex min-h-[54px] w-full items-center justify-center rounded-xl bg-green-600 px-5 text-center text-base font-bold text-white shadow-md transition hover:bg-green-700 hover:shadow-lg active:scale-[0.99]"
         >
-          👉 프로그램 신청하고 부모교육 함께 참여하기
+          👉 부모교육 함께 참여하기
         </a>
       </section>
 
